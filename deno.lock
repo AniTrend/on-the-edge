@@ -65,7 +65,7 @@
     "npm:@opentelemetry/exporter-metrics-otlp-http@0.303": "0.303.0_@opentelemetry+api@1.10.0",
     "npm:@opentelemetry/exporter-trace-otlp-http@0.303": "0.303.0_@opentelemetry+api@1.10.0",
     "npm:@opentelemetry/instrumentation-http@0.303": "0.303.0_@opentelemetry+api@1.10.0",
-    "npm:@opentelemetry/instrumentation-mongodb@0.79": "0.79.1_@opentelemetry+api@1.10.0",
+    "npm:@opentelemetry/instrumentation-mongodb@0.80": "0.80.0_@opentelemetry+api@1.10.0",
     "npm:@opentelemetry/resources@3": "3.2.0_@opentelemetry+api@1.10.0",
     "npm:@opentelemetry/sdk-logs@3": "3.2.0_@opentelemetry+api@1.10.0",
     "npm:@opentelemetry/sdk-metrics@3": "3.2.0_@opentelemetry+api@1.10.0",
@@ -342,9 +342,6 @@
         "sparse-bitfield"
       ]
     },
-    "@opentelemetry/api-config@0.302.0": {
-      "integrity": "sha512-IJboc3K8crc3KMNmDA4Q3G1KYsVwWU9qma+RjEORA8o0KQ17DnC6ARilFBEFEY+ur4IG6cFqJ5YgTkDRWgw85Q=="
-    },
     "@opentelemetry/api-config@0.303.0": {
       "integrity": "sha512-tpMc1X29W4e7YH8BzHxXPZJUXVQ8QwEngXUVq0QgzlgB8IhBIh7MvZ8EO8t1HWAo1Jo3ZX0FEqEMYpHwn2DBzw=="
     },
@@ -477,35 +474,26 @@
       "integrity": "sha512-G2FtoUyYMIb5x5zilnfIlJQfUYkT9yIGA7x6j3WRq+wPg/veTXFRPD91t7v8F3e0KtT0Aug4jurHYH7TPlWfuw==",
       "dependencies": [
         "@opentelemetry/api",
-        "@opentelemetry/api-config@0.303.0",
+        "@opentelemetry/api-config",
         "@opentelemetry/core",
-        "@opentelemetry/instrumentation@0.303.0_@opentelemetry+api@1.10.0",
+        "@opentelemetry/instrumentation",
         "@opentelemetry/semantic-conventions",
         "forwarded-parse"
       ]
     },
-    "@opentelemetry/instrumentation-mongodb@0.79.1_@opentelemetry+api@1.10.0": {
-      "integrity": "sha512-zRqVQF5H3CRraWzvQHrulGAau/HALdgmU/n0+bD6B6+apCi0i7VnQz9YActPXidgR2cao3PunVlaPj6qIsZ+eA==",
+    "@opentelemetry/instrumentation-mongodb@0.80.0_@opentelemetry+api@1.10.0": {
+      "integrity": "sha512-1LtMBn8lCIbUFZo2P5qy+HESvGt4UtQiUhAh6tl3I5uVyF5JST8Tdc2y0iTnygH4ImbvGMEC2jtNNtwvlZZ1MQ==",
       "dependencies": [
         "@opentelemetry/api",
-        "@opentelemetry/instrumentation@0.302.0_@opentelemetry+api@1.10.0",
+        "@opentelemetry/instrumentation",
         "@opentelemetry/semantic-conventions"
-      ]
-    },
-    "@opentelemetry/instrumentation@0.302.0_@opentelemetry+api@1.10.0": {
-      "integrity": "sha512-O0pLYfhVeFakXHMOmaoATv1y6DYAh/mblWbhlJVx4F2rqmBgYJp/cmzi7jaWp3i+2WSLfEJmY4cN0OL9lmSCBw==",
-      "dependencies": [
-        "@opentelemetry/api",
-        "@opentelemetry/api-config@0.302.0",
-        "import-in-the-middle",
-        "require-in-the-middle"
       ]
     },
     "@opentelemetry/instrumentation@0.303.0_@opentelemetry+api@1.10.0": {
       "integrity": "sha512-BTCCgUDsRu9qwlnHUci2sqgfijGenAMbWCH0lbekfHZWj22Gor2ijXy2IJhBf7Bb0M11XCRoGbfOuVAEwVuMHA==",
       "dependencies": [
         "@opentelemetry/api",
-        "@opentelemetry/api-config@0.303.0",
+        "@opentelemetry/api-config",
         "import-in-the-middle",
         "require-in-the-middle"
       ]
@@ -558,7 +546,7 @@
       "integrity": "sha512-wVo8FB8sgYJfhyfrj951x8Xe7T3Ei4acpQrpDwlETwxnTBx63KGw0+nFQlGLNbwztM89cWkkAh6kW8YueVGWyw==",
       "dependencies": [
         "@opentelemetry/api",
-        "@opentelemetry/api-config@0.303.0",
+        "@opentelemetry/api-config",
         "@opentelemetry/core",
         "yaml"
       ]
@@ -584,7 +572,7 @@
       "integrity": "sha512-kLtb8d4/dz1PG1jGJMg7S1suFwtgkGuMeHNea0dki6SNG9CFzEJfAw4mYp137Jp8wNit1pV7nsSAqZ/Xi6E9zg==",
       "dependencies": [
         "@opentelemetry/api",
-        "@opentelemetry/api-config@0.303.0",
+        "@opentelemetry/api-config",
         "@opentelemetry/context-async-hooks",
         "@opentelemetry/core",
         "@opentelemetry/exporter-logs-otlp-grpc",
@@ -598,7 +586,7 @@
         "@opentelemetry/exporter-trace-otlp-http",
         "@opentelemetry/exporter-trace-otlp-proto",
         "@opentelemetry/exporter-zipkin",
-        "@opentelemetry/instrumentation@0.303.0_@opentelemetry+api@1.10.0",
+        "@opentelemetry/instrumentation",
         "@opentelemetry/otlp-exporter-base",
         "@opentelemetry/otlp-grpc-exporter-base",
         "@opentelemetry/propagator-b3",
@@ -922,7 +910,7 @@
       "npm:@opentelemetry/exporter-metrics-otlp-http@0.303",
       "npm:@opentelemetry/exporter-trace-otlp-http@0.303",
       "npm:@opentelemetry/instrumentation-http@0.303",
-      "npm:@opentelemetry/instrumentation-mongodb@0.79",
+      "npm:@opentelemetry/instrumentation-mongodb@0.80",
       "npm:@opentelemetry/resources@3",
       "npm:@opentelemetry/sdk-logs@3",
       "npm:@opentelemetry/sdk-metrics@3",
